@@ -1,0 +1,49 @@
+*{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+.conteneur{
+    background-color: whitesmoke;
+        text-align: center;
+        margin-top: 100px;
+        padding: 20px;
+        border: 1px solid black;
+        border-radius: 5px;
+        box-shadow: 5px 5px 10px grey;
+}
+.Energie{
+    width: 180px;
+        height: 180px;
+        border-radius: 5px;
+        background-color: rgb(81, 79, 79);
+        margin: auto;
+        margin-bottom: 15px;
+        transition: 0.5s;
+}
+button{
+        cursor: pointer;
+        border-radius: 5px;
+        border: none;
+        color: white;
+    }
+#cafe{
+        padding: 5px 30px;
+        background-color: green;
+    }
+#travailler{
+    padding: 5px 30px;
+    background-color: blue;
+
+}
+#finjournee{
+    padding: 5px 30px;
+    background-color: red;
+}
